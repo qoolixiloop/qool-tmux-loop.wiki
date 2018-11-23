@@ -1,9 +1,128 @@
 <h1 align="center"> qool-tmux-loop.wiki </h1>
 <h2 align="center"> How the 'TMUX' Terminal-Multiplexer Start-Up-Script works </h2>
-coming soon
+
+| Code | Comment |
+| :--------------- | :--------------------- |
+```bash |
+#!/bin/sh |
+    |
+# $ . tmux-default sessionname |
+# Ctrl-B d |
+# $ tmux -ls |
+# $ tmux attach-session -t sessionname |
+# $ tmux kill-session -t sessionname |
+  |
+tmux new-session -s "$1" -n '1-MC' 'mc' \; \  |
+new-window -n '1-B1' \; \  |
+  select-pane -t 0 \; \  |
+  send-keys "cd $HOME" C-m \; \  |
+attach-session -t "$1" \;  |
+```  |
 
 
+```bash
+#!/bin/sh
 
+# $ . tmux-default sessionname
+# Ctrl-B d
+# $ tmux -ls
+# $ tmux attach-session -t sessionname
+# $ tmux kill-session -t sessionname
+
+tmux new-session -s "$1" -n '1-MC' 'mc' \; \
+new-window -n '1-B1' \; \
+  select-pane -t 0 \; \
+  send-keys "cd $HOME" C-m \; \
+new-window -n '2-B1' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 50 \; \
+    select-pane -t 0 \; \
+    send-keys "cd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-B2' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 50 \; \
+    select-pane -t 0 \; \
+    send-keys "cd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C1' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C2' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C3' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C4' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C5' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C6' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C7' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+new-window -n '2-C8' \; \
+  select-pane -t 0 \; \
+  split-window -h -p 35 \; \
+    select-pane -t 0 \; \
+    send-keys 'vim' C-m \; \
+    send-keys ":Explore $HOME" C-m \; \
+    send-keys ":lcd $HOME" C-m \; \
+    select-pane -t 1 \; \
+    send-keys "cd $HOME" C-m \; \
+select-window -t '1-MC' \; \
+  select-pane -t 0  \; \
+attach-session -t "$1" \;
+```
 
 
 
