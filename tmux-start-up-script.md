@@ -1,128 +1,24 @@
 <h1 align="center"> qool-tmux-loop.wiki </h1>
 <h2 align="center"> How the 'TMUX' Terminal-Multiplexer Start-Up-Script works </h2>
 
-| Code | Comment |
-| :--------------- | :--------------------- |
-```bash |
-#!/bin/sh |
-    |
-# $ . tmux-default sessionname |
-# Ctrl-B d |
-# $ tmux -ls |
-# $ tmux attach-session -t sessionname |
-# $ tmux kill-session -t sessionname |
-  |
-tmux new-session -s "$1" -n '1-MC' 'mc' \; \  |
-new-window -n '1-B1' \; \  |
-  select-pane -t 0 \; \  |
-  send-keys "cd $HOME" C-m \; \  |
-attach-session -t "$1" \;  |
-```  |
 
 
-```bash
-#!/bin/sh
+![png][1]
+![jpg][2]
 
-# $ . tmux-default sessionname
-# Ctrl-B d
-# $ tmux -ls
-# $ tmux attach-session -t sessionname
-# $ tmux kill-session -t sessionname
+[//]: # (place pictures into repo.wiki/pictures)
 
-tmux new-session -s "$1" -n '1-MC' 'mc' \; \
-new-window -n '1-B1' \; \
-  select-pane -t 0 \; \
-  send-keys "cd $HOME" C-m \; \
-new-window -n '2-B1' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 50 \; \
-    select-pane -t 0 \; \
-    send-keys "cd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-B2' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 50 \; \
-    select-pane -t 0 \; \
-    send-keys "cd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C1' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C2' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C3' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C4' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C5' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C6' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C7' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-new-window -n '2-C8' \; \
-  select-pane -t 0 \; \
-  split-window -h -p 35 \; \
-    select-pane -t 0 \; \
-    send-keys 'vim' C-m \; \
-    send-keys ":Explore $HOME" C-m \; \
-    send-keys ":lcd $HOME" C-m \; \
-    select-pane -t 1 \; \
-    send-keys "cd $HOME" C-m \; \
-select-window -t '1-MC' \; \
-  select-pane -t 0  \; \
-attach-session -t "$1" \;
-```
+[1]: pictures/Tmux-startup.png
+[2]: pictures/Tmux-startup.jpg
+
+
+
+<iframe
+  src="https://carbon.now.sh/embed/?bg=rgba(171%2C%20184%2C%20195%2C%201)&t=tomorrow-night-bright&wt=none&l=application%2Fx-sh&ds=true&dsyoff=20px&dsblur=68px&wc=true&wa=true&pv=48px&ph=32px&ln=false&fm=Hack&fs=14px&lh=133%25&si=false&code=%2523!%252Fbin%252Fsh%250A%250A%2523%2520%2524%2520.%2520tmux-default%2520sessionname%250A%2523%2520Ctrl-B%2520d%250A%2523%2520%2524%2520tmux%2520-ls%250A%2523%2520%2524%2520tmux%2520attach-session%2520-t%2520sessionname%250A%2523%2520%2524%2520tmux%2520kill-session%2520-t%2520sessionname%250A%250Atmux%2520new-session%2520-s%2520%2522%25241%2522%2520-n%2520'1-MC'%2520'mc'%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'1-B1'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-B1'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252050%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-B2'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252050%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C1'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C2'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C3'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C4'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C5'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C6'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C7'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Anew-window%2520-n%2520'2-C8'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520split-window%2520-h%2520-p%252035%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25200%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520'vim'%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253AExplore%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522%253Alcd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520select-pane%2520-t%25201%2520%255C%253B%2520%255C%250A%2520%2520%2520%2520send-keys%2520%2522cd%2520%2524HOME%2522%2520C-m%2520%255C%253B%2520%255C%250Aselect-window%2520-t%2520'1-MC'%2520%255C%253B%2520%255C%250A%2520%2520select-pane%2520-t%25200%2520%2520%255C%253B%2520%255C%250Aattach-session%2520-t%2520%2522%25241%2522%2520%255C%253B&es=2x&wm=false&ts=false"
+  style="transform:scale(0.7); width:1024px; height:473px; border:0; overflow:hidden;"
+  sandbox="allow-scripts allow-same-origin">
+</iframe>
+
 
 
 
