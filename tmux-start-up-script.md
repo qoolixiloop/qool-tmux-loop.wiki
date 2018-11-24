@@ -8,6 +8,21 @@
 > :sparkles:
 
 
+### 📸 Screenshots of the Tmux Start-up Script
+> Please click the button below to see two screenshots, showing my Tmux start up script. The picture was created with a Vim Plugin sending my code to https://carbon.now.sh. The lines are commented.
+>
+> <details>
+> <summary> 📖  open the screenshot </summary>
+>
+> 📸
+>
+> * ![tmux-startup script][1]
+>
+> 📸
+>
+> </details>
+
+
 ### 🌎 Links
 > Please click the button below if you would like to navigate to other pages of
 this repository.
@@ -21,21 +36,6 @@ this repository.
 > [Tmux Wiki: Cheet-Sheet][1304]  
 >
 > 🌎 
-> </details>
-
-
-### 📸 Screenshots of the Tmux Start-up Script
-> Please click the button below to see two screenshots, showing my Tmux start up script. The picture was created with a Vim Plugin sending my code to https://carbon.now.sh. The lines are commented.
->
-> <details>
-> <summary> 📖  open the screenshot </summary>
->
-> 📸
->
-> * ![tmux-startup script][1]
->
-> 📸
->
 > </details>
 
 
