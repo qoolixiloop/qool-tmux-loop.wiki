@@ -9,7 +9,7 @@
 
 
 ### 📸 Screenshots of the Tmux Start-up Script
-> Please click the button below to see two screenshots, showing my Tmux start up script. The picture was created with a Vim Plugin sending my code to https://carbon.now.sh. The lines are commented.
+> Please click the button below to see two screenshots, showing my Tmux start up script. The picture was created with a Vim Plugin sending my code to [Carbon.Now.Sh][20]. The lines are commented.
 >
 > <details>
 > <summary> 📖  open the screenshot </summary>
@@ -106,10 +106,8 @@ qoolixiloop, 23. Nov. 2018
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
 
-
-[//]: # (place pictures into repo.wiki/pictures)
-
 [1]: pictures/Tmux-startup.png
+[20]: https://carbon.now.sh
 
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')

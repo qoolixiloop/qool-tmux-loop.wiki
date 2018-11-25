@@ -3,11 +3,41 @@
 coming soon
 
 
+### 💖 Welcome Dear Friend!  
+> You are visiting the qoolixiloop **Tmux Wiki**. Please read on, if you like to find out, how you can profit from it.  
+> Enjoy!  
+> :sparkles:
 
 
+### 📸 Screenshots
+> Please click the button below to see the screenshot, showing... The picture was created with a Vim Plugin sending my code to [Carbon.Now.Sh][20].
+>
+> <details>
+> <summary> 📖  open the screenshot </summary>
+>
+> 📸
+>
+> * ![][]
+>
+> 📸
+>
+> </details>
 
 
-
+### 🌎 Links
+> Please click the button below if you would like to navigate to other pages of
+this repository.
+> <details>
+> <summary> 📖 click me to see the links </summary>
+> 🌎 
+>
+> [Tmux code: Script to download][1301]  
+> [Tmux Wiki: Home][1302]  
+> [Tmux Wiki: Cheet-Sheet][1304]  
+> [Tmux Wiki: Tmux start-up script][1305]  
+>
+> 🌎 
+> </details>
 
 
 ### 💻 About me
@@ -70,12 +100,14 @@ coming soon
 </p>
 
 ------------------------
-qoolixiloop, 23. Nov. 2018  
+qoolixiloop, 24. Nov. 2018  
 
 
 
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
+
+[20]: https://carbon.now.sh
 
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
