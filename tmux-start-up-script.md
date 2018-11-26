@@ -9,7 +9,7 @@
 
 
 ### 📸 Screenshots of the Tmux Start-up Script
-> Please click the button below to see two screenshots, showing my Tmux start up script. The picture was created with a Vim Plugin sending my code to [Carbon.Now.Sh][20]. The lines are commented.
+> Please click the button below to see two screenshots, showing my Tmux start-up script. The picture was created with a Vim-Plugin sending my code to [Carbon.Now.Sh][20]. The lines are commented.
 >
 > <details>
 > <summary> 📖  open the screenshot </summary>
