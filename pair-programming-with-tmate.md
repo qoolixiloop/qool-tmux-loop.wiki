@@ -8,10 +8,10 @@
 > :sparkles:
 
 ### 📺 Videos
-> Please click the button below to see the video, showing a Tmate Shared Session between three Laptops. Two are starting a pair-programming session and one person is just watching.
+> Please click the button below to see the video of my little demo tutorial. It is about a shared session with Tmate between three users: One person is starting a pair-programming session, another is joining for actual work over an SSH connection and one person is just watching over an https connection with his/her Browser.
 >
 > <details>
-> <summary> 📖  open the screenshot </summary>
+> <summary> 📖  please click to open the video link </summary>
 >
 > <p align="center">  
 > <a href="https://www.youtube.com/embed/iTpWkH50gYY" >  
@@ -23,7 +23,7 @@
 
 
 ### 📸 Screenshots
-> Please click the button below to see a screenshot, from my little demo-tutorial about screen sharing and pair-programming.
+> Please click the button below to see a screenshot from my little demo-tutorial about screen sharing and pair-programming.
 >
 > <details>
 > <summary> 📖  open the screenshot </summary>
