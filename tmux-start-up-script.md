@@ -16,7 +16,7 @@
 >
 > 📸
 >
-> * ![tmux-startup script][1]
+> ![tmux-startup script][1]
 >
 > 📸
 >

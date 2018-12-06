@@ -1,6 +1,5 @@
 <h1 align="center"> qool-tmux-loop.wiki </h1>
 <h2 align="center"> How to Pair-Program with 'TMUX' Terminal-Multiplexer </h2>
-coming soon
 
 
 ### 💖 Welcome Dear Friend!  
@@ -8,16 +7,30 @@ coming soon
 > Enjoy!  
 > :sparkles:
 
+### 📺 Videos
+> Please click the button below to see the video, showing a Tmate Shared Session between three Laptops. Two are starting a pair-programming session and one person is just watching.
+>
+> <details>
+> <summary> 📖  open the screenshot </summary>
+>
+> <p align="center">  
+> <a href="https://www.youtube.com/embed/iTpWkH50gYY" >  
+> <img src="pictures/Tmux-RecordMyDesktop_Screenshot.png" alt="Tmate Pair-Programming"/>  
+> </a>
+> </p>  
+>
+> </details>
+
 
 ### 📸 Screenshots
-> Please click the button below to see the screenshot, showing... The picture was created with a Vim Plugin sending my code to [Carbon.Now.Sh][20].
+> Please click the button below to see a screenshot, from my little demo-tutorial about screen sharing and pair-programming.
 >
 > <details>
 > <summary> 📖  open the screenshot </summary>
 >
 > 📸
 >
-> * ![][]
+> ![Desktop Screenshot][1]
 >
 > 📸
 >
@@ -107,7 +120,7 @@ qoolixiloop, 24. Nov. 2018
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
 
-[20]: https://carbon.now.sh
+[1]: pictures/Tmux-RecordMyDesktop_Screenshot.png
 
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
