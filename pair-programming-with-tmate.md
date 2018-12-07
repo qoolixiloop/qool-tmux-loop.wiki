@@ -12,13 +12,17 @@
 >
 > <details>
 > <summary> 📖  please click to open the video link </summary>
+> 📺
+>
+> To start the YouTube video please click on the image below.
 >
 > <p align="center">  
-> <a href="https://www.youtube.com/embed/iTpWkH50gYY" >  
+> <a href="https://www.youtube.com/embed/4GonfNN4w0s" >  
 > <img src="pictures/Tmux-RecordMyDesktop_Screenshot.png" alt="Tmate Pair-Programming"/>  
 > </a>
 > </p>  
 >
+> 📺
 > </details>
 
 
@@ -113,7 +117,7 @@ this repository.
 </p>
 
 ------------------------
-qoolixiloop, 24. Nov. 2018  
+qoolixiloop, 7. Dec. 2018  
 
 
 
