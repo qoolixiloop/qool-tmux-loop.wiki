@@ -10,14 +10,18 @@ coming soon
 
 
 ### 📸 Screenshots
-> Please click the button below to see the screenshot, showing... The picture was created with a Vim Plugin sending my code to [Carbon.Now.Sh][20].
->
+> This section contains three screenshots with the few most useful
+> Tmux-Shell-commands, Tmux-commands and Tmux-shortcuts.  
 > <details>
 > <summary> 📖  open the screenshot </summary>
 >
 > 📸
 >
-> * ![chart][1]
+> The list of Tmux-commands and shortcuts is quite big. Since I wrote my Tmux-startup script, I never had to use more than the following Tmux-Shell-commands, Tmux-commands and Tmux-shortcuts.  
+>
+> ![shell commands][1]
+> ![shell commands][2]
+> ![shell commands][3]
 >
 > 📸
 >
@@ -100,15 +104,18 @@ this repository.
 </p>
 
 ------------------------
-qoolixiloop, 23. Nov. 2018  
+qoolixiloop, 10. Dec. 2018  
 
 
 
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
 
-[1]: pictures/chart_1.png
+[1]: pictures/cheetsheet_1.png
+[2]: pictures/cheetsheet_2.png
+[3]: pictures/cheetsheet_3.png
 [20]: https://carbon.now.sh
+
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
 
