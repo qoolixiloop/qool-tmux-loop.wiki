@@ -10,14 +10,15 @@ coming soon
 
 
 ### 📸 Screenshots
-> This section contains three screenshots with the few most useful
-> Tmux-Shell-commands, Tmux-commands and Tmux-shortcuts.  
+> This section contains three screenshots with the few most useful Tmux-Shell-commands, Tmux-commands and Tmux-shortcuts.  
 > <details>
 > <summary> 📖  open the screenshot </summary>
 >
 > 📸
 >
-> The list of Tmux-commands and shortcuts is quite big. Since I wrote my Tmux-startup script, I never had to use more than the following Tmux-Shell-commands, Tmux-commands and Tmux-shortcuts.  
+> The full list of Tmux-commands and shortcuts is quite big. But since I wrote and use my Tmux-startup script, I never had to use more than the following few Tmux-Shell-commands, Tmux-commands and Tmux-shortcuts, and even those very rarely.  
+>
+> By the way, it is good to know, that a Tmux-session is not stopped by just closing the shell. It is even save from accidentally logging out. You will have to use the shown command or shutdown your computer to stop a Tmux-session. If you closed your shell, you can reattach to a still running session with the Tmux-shell command shown below.  
 >
 > ![shell commands][1]
 > ![shell commands][2]
@@ -37,7 +38,7 @@ this repository.
 >
 > [Tmux code: Script to download][1301]  
 > [Tmux Wiki: Home][1302]  
-> [Tmux Wiki: Pair-Programming][1303]  
+> [Tmux Wiki: Pair-Programming with Tmate][1303]  
 > [Tmux Wiki: Tmux start-up script][1305]  
 >
 > 🌎 
