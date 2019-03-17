@@ -1,5 +1,5 @@
 <h1 align="center"> qool-tmux-loop.wiki </h1>
-<h2 align="center"> 'TMUX' Terminal-Multiplexer Cheet-Sheet and how to use it efficiently </h2>
+<h2 align="center"> 'TMUX' Terminal-Multiplexer Cheat-Sheet and how to use it efficiently </h2>
 coming soon
 
 
